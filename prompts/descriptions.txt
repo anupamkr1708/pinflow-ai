@@ -1,0 +1,11 @@
+Write a Pinterest SEO description for:
+
+TITLE: {title}
+
+Include keywords naturally:
+AI tools, automation, passive income, digital products, productivity.
+
+Rules:
+- 2 short lines
+- friendly tone
+- include call to action

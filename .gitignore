@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated outputs
+assets/images/
+assets/csv/
+
+# Private assets
+assets/fonts/
+assets/templates/
+
+# Testing
+.pytest_cache/
+.coverage
